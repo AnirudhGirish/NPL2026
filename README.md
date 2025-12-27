@@ -35,7 +35,7 @@ The application supports two verification methods:
 
 | Platform | Download | Requirements |
 |----------|----------|--------------|
-| Android | [**Download APK**](https://expo.dev/accounts/anirudhgirish/projects/npl26-verify/builds/61cdc30c-2844-4faa-a3cb-0b7b9e5f8392) | Android 6.0+ (API 23) |
+| Android | [**Download APK**](https://github.com/AnirudhGirish/NPL2026/releases/tag/v1.0.0) | Android 6.0+ (API 23) |
 
 > **Installation Note**: Enable "Install from unknown sources" in device settings before installation.
 
