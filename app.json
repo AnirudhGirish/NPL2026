@@ -1,28 +1,36 @@
 {
   "expo": {
-    "name": "AddharVerify",
-    "slug": "AddharVerify",
+    "name": "NPL26 Verify",
+    "slug": "npl26-verify",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/images/icon.png",
-    "scheme": "addharverify",
-    "userInterfaceStyle": "automatic",
+    "scheme": "npl26verify",
+    "userInterfaceStyle": "dark",
     "newArchEnabled": true,
     "splash": {
       "image": "./assets/images/splash-icon.png",
       "resizeMode": "contain",
-      "backgroundColor": "#ffffff"
+      "backgroundColor": "#0A0F1E"
     },
     "ios": {
-      "supportsTablet": true
+      "supportsTablet": true,
+      "bundleIdentifier": "com.nvpsa.npl26verify",
+      "infoPlist": {
+        "NSCameraUsageDescription": "This app uses the camera to scan Aadhaar QR codes for player verification."
+      }
     },
     "android": {
       "adaptiveIcon": {
         "foregroundImage": "./assets/images/adaptive-icon.png",
-        "backgroundColor": "#ffffff"
+        "backgroundColor": "#0A0F1E"
       },
       "edgeToEdgeEnabled": true,
-      "predictiveBackGestureEnabled": false
+      "package": "com.nvpsa.npl26verify",
+      "permissions": [
+        "android.permission.CAMERA",
+        "android.permission.RECORD_AUDIO"
+      ]
     },
     "web": {
       "bundler": "metro",
@@ -30,10 +38,22 @@
       "favicon": "./assets/images/favicon.png"
     },
     "plugins": [
-      "expo-router"
+      "expo-router",
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "This app uses the camera to scan Aadhaar QR codes for player verification."
+        }
+      ]
     ],
     "experiments": {
       "typedRoutes": true
+    },
+    "extra": {
+      "router": {},
+      "eas": {
+        "projectId": "ab997a37-1b0f-4c49-b931-ea91b796e65f"
+      }
     }
   }
 }
